@@ -1,0 +1,5 @@
+attribute,field,networks,present,missing,missing_by_region
+deliveries_MWh_yr,livraisons,842,830,12,Auvergne-Rhône-Alpes:4;Hauts-de-France:2;Grand Est:2;Provence-Alpes-Côte d'Azur:1;Bretagne:1;Normandie:1;Bourgogne-Franche-Comté:1
+capacity_MW,puissance_,842,823,19,Auvergne-Rhône-Alpes:4;Occitanie:3;Île-de-France:3;Hauts-de-France:2;Normandie:2;Grand Est:2;Provence-Alpes-Côte d'Azur:1;Bretagne:1;Centre-Val de Loire:1
+delivery_points,nb_pdl,842,832,10,Auvergne-Rhône-Alpes:3;Hauts-de-France:2;Provence-Alpes-Côte d'Azur:1;Bretagne:1;Normandie:1;Grand Est:1;Bourgogne-Franche-Comté:1
+length_km,longueur_r,842,578,264,Auvergne-Rhône-Alpes:68;Bourgogne-Franche-Comté:35;Grand Est:28;Nouvelle-Aquitaine:28;Île-de-France:22;Bretagne:19;Occitanie:16;Provence-Alpes-Côte d'Azur:13;Normandie:10;Centre-Val de Loire:10;Hauts-de-France:9;Pays de la Loire:6

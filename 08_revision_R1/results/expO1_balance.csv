@@ -1,0 +1,14 @@
+quantity,value,unit,basis
+"heating capacity (delivered, power)",3.0,MW,stated [46]
+"cooling capacity (recovered, power)",2.1,MW,stated [46]
+heat-pump electrical input,0.9,MW,derived under A1
+COP_H at that operating point,3.333,-,derived under A1; not stated by source
+recovered share of delivered heat,0.7,-,derived under A1
+annual delivered heat (share 50%),10500.0,MWh/yr,"derived from stated 21,000 MWh/yr x stated share"
+full-load hours at 3.0 MW (share 50%),3500.0,h/yr,derived
+annual recovered heat (share 50%),7350.0,MWh/yr,derived under A1 extended to annual mean
+annual heat-pump electricity (share 50%),3150.0,MWh/yr,derived under A1 extended to annual mean
+annual delivered heat (share 70%),14700.0,MWh/yr,"derived from stated 21,000 MWh/yr x stated share"
+full-load hours at 3.0 MW (share 70%),4900.0,h/yr,derived
+annual recovered heat (share 70%),10290.0,MWh/yr,derived under A1 extended to annual mean
+annual heat-pump electricity (share 70%),4410.0,MWh/yr,derived under A1 extended to annual mean

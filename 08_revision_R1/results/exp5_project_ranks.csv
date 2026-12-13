@@ -1,0 +1,235 @@
+variant,scheme,case_id,project,facility_id,rank_1km,rank_2p5km,rank_5km,rank_10km,rank_1km_baseline,rank_2p5km_baseline,rank_5km_baseline,rank_10km_baseline,pools_2p5km,schools_2p5km
+A_both,D4,E01,Equinix PA10,FR_way_1121454054,49,54,44,51,93,76,74,69,1.0,88.0
+A_both,D4,E02,Telia Helsinki Data Center (Telia HDC),FI_way_640329703,247,224,204,180,274,231,220,194,0.0,25.0
+A_both,D4,E03,Meta Odense data centre,DK_way_648731568,889,943,1024,969,930,924,1018,970,0.0,3.0
+A_both,D4,E03,Meta Odense data centre,DK_way_940299764,920,951,1026,994,951,938,1015,992,0.0,3.0
+A_both,D4,E04,NorthC Datacenter Aalsmeer,NL_node_2765259404,640,754,746,703,577,720,735,697,0.0,9.0
+A_both,D4,E05,Digital Realty VIE1 & VIE2,AT_way_31990236,90,148,188,199,99,141,189,192,1.0,31.0
+A_both,D4,E06,Google Hamina data centre,FI_way_323686447,1166,1199,1174,1184,1164,1197,1180,1190,0.0,1.0
+A_both,D4,E06,Google Hamina data centre,FI_way_748868810,1161,1198,1171,1185,1156,1194,1178,1189,0.0,1.0
+A_both,D4,E06,Google Hamina data centre,FI_way_1339135383,1170,1170,1183,1187,1168,1171,1185,1192,0.0,1.0
+A_both,D4,E06,Google Hamina data centre,FI_relation_4510018,1155,1195,1177,1186,1155,1193,1183,1191,0.0,1.0
+A_both,D4,E07,NorthC Datacenter Eindhoven (High Tech Campus),NL_node_3918634315,830,633,553,608,797,592,540,601,0.0,12.0
+A_both,D4,E08,Yandex Mantsala data centre,FI_way_846760920,934,992,1032,1116,908,967,1049,1107,0.0,1.0
+A_both,D4,E08,Yandex Mantsala data centre,FI_way_1246864464,950,1002,1030,1115,934,970,1048,1105,0.0,1.0
+A_both,D6,E01,Equinix PA10,FR_way_1121454054,67,50,43,51,93,76,74,69,1.0,88.0
+A_both,D6,E02,Telia Helsinki Data Center (Telia HDC),FI_way_640329703,260,231,200,177,274,231,220,194,0.0,25.0
+A_both,D6,E03,Meta Odense data centre,DK_way_648731568,889,937,1008,961,930,924,1018,970,0.0,3.0
+A_both,D6,E03,Meta Odense data centre,DK_way_940299764,919,947,1009,985,951,938,1015,992,0.0,3.0
+A_both,D6,E04,NorthC Datacenter Aalsmeer,NL_node_2765259404,614,727,755,688,577,720,735,697,0.0,9.0
+A_both,D6,E05,Digital Realty VIE1 & VIE2,AT_way_31990236,112,137,186,196,99,141,189,192,1.0,31.0
+A_both,D6,E06,Google Hamina data centre,FI_way_323686447,1166,1199,1182,1190,1164,1197,1180,1190,0.0,1.0
+A_both,D6,E06,Google Hamina data centre,FI_way_748868810,1161,1198,1180,1191,1156,1194,1178,1189,0.0,1.0
+A_both,D6,E06,Google Hamina data centre,FI_way_1339135383,1169,1170,1184,1194,1168,1171,1185,1192,0.0,1.0
+A_both,D6,E06,Google Hamina data centre,FI_relation_4510018,1154,1195,1183,1192,1155,1193,1183,1191,0.0,1.0
+A_both,D6,E07,NorthC Datacenter Eindhoven (High Tech Campus),NL_node_3918634315,836,635,515,590,797,592,540,601,0.0,12.0
+A_both,D6,E08,Yandex Mantsala data centre,FI_way_846760920,932,996,1061,1111,908,967,1049,1107,0.0,1.0
+A_both,D6,E08,Yandex Mantsala data centre,FI_way_1246864464,948,1007,1059,1109,934,970,1048,1105,0.0,1.0
+A_orig,D4,E01,Equinix PA10,FR_way_1121454054,93,76,74,69,70,70,58,61,0.0,0.0
+A_orig,D4,E02,Telia Helsinki Data Center (Telia HDC),FI_way_640329703,274,231,220,194,222,221,203,174,0.0,0.0
+A_orig,D4,E03,Meta Odense data centre,DK_way_648731568,930,924,1018,970,929,946,1017,971,0.0,0.0
+A_orig,D4,E03,Meta Odense data centre,DK_way_940299764,951,938,1015,992,951,950,1014,987,0.0,0.0
+A_orig,D4,E04,NorthC Datacenter Aalsmeer,NL_node_2765259404,577,720,735,697,568,707,720,688,0.0,0.0
+A_orig,D4,E05,Digital Realty VIE1 & VIE2,AT_way_31990236,99,141,189,192,117,148,193,196,0.0,0.0
+A_orig,D4,E06,Google Hamina data centre,FI_way_323686447,1164,1197,1180,1190,1165,1197,1179,1190,0.0,0.0
+A_orig,D4,E06,Google Hamina data centre,FI_way_748868810,1156,1194,1178,1189,1155,1194,1177,1189,0.0,0.0
+A_orig,D4,E06,Google Hamina data centre,FI_way_1339135383,1168,1171,1185,1192,1168,1171,1185,1192,0.0,0.0
+A_orig,D4,E06,Google Hamina data centre,FI_relation_4510018,1155,1193,1183,1191,1153,1193,1182,1191,0.0,0.0
+A_orig,D4,E07,NorthC Datacenter Eindhoven (High Tech Campus),NL_node_3918634315,797,592,540,601,745,504,513,559,0.0,0.0
+A_orig,D4,E08,Yandex Mantsala data centre,FI_way_846760920,908,967,1049,1107,909,973,1047,1113,0.0,0.0
+A_orig,D4,E08,Yandex Mantsala data centre,FI_way_1246864464,934,970,1048,1105,935,979,1045,1111,0.0,0.0
+A_orig,D6,E01,Equinix PA10,FR_way_1121454054,93,76,74,69,70,70,58,61,0.0,0.0
+A_orig,D6,E02,Telia Helsinki Data Center (Telia HDC),FI_way_640329703,274,231,220,194,222,221,203,174,0.0,0.0
+A_orig,D6,E03,Meta Odense data centre,DK_way_648731568,930,924,1018,970,929,946,1017,971,0.0,0.0
+A_orig,D6,E03,Meta Odense data centre,DK_way_940299764,951,938,1015,992,951,950,1014,987,0.0,0.0
+A_orig,D6,E04,NorthC Datacenter Aalsmeer,NL_node_2765259404,577,720,735,697,568,707,720,688,0.0,0.0
+A_orig,D6,E05,Digital Realty VIE1 & VIE2,AT_way_31990236,99,141,189,192,117,148,193,196,0.0,0.0
+A_orig,D6,E06,Google Hamina data centre,FI_way_323686447,1164,1197,1180,1190,1165,1197,1179,1190,0.0,0.0
+A_orig,D6,E06,Google Hamina data centre,FI_way_748868810,1156,1194,1178,1189,1155,1194,1177,1189,0.0,0.0
+A_orig,D6,E06,Google Hamina data centre,FI_way_1339135383,1168,1171,1185,1192,1168,1171,1185,1192,0.0,0.0
+A_orig,D6,E06,Google Hamina data centre,FI_relation_4510018,1155,1193,1183,1191,1153,1193,1182,1191,0.0,0.0
+A_orig,D6,E07,NorthC Datacenter Eindhoven (High Tech Campus),NL_node_3918634315,797,592,540,601,745,504,513,559,0.0,0.0
+A_orig,D6,E08,Yandex Mantsala data centre,FI_way_846760920,908,967,1049,1107,909,973,1047,1113,0.0,0.0
+A_orig,D6,E08,Yandex Mantsala data centre,FI_way_1246864464,934,970,1048,1105,935,979,1045,1111,0.0,0.0
+A_pools,D4,E01,Equinix PA10,FR_way_1121454054,92,75,74,69,93,76,74,69,1.0,0.0
+A_pools,D4,E02,Telia Helsinki Data Center (Telia HDC),FI_way_640329703,277,232,220,194,274,231,220,194,0.0,0.0
+A_pools,D4,E03,Meta Odense data centre,DK_way_648731568,930,929,1017,968,930,924,1018,970,0.0,0.0
+A_pools,D4,E03,Meta Odense data centre,DK_way_940299764,951,939,1015,992,951,938,1015,992,0.0,0.0
+A_pools,D4,E04,NorthC Datacenter Aalsmeer,NL_node_2765259404,583,722,740,698,577,720,735,697,0.0,0.0
+A_pools,D4,E05,Digital Realty VIE1 & VIE2,AT_way_31990236,99,143,187,191,99,141,189,192,1.0,0.0
+A_pools,D4,E06,Google Hamina data centre,FI_way_323686447,1164,1198,1182,1190,1164,1197,1180,1190,0.0,0.0
+A_pools,D4,E06,Google Hamina data centre,FI_way_748868810,1157,1196,1178,1189,1156,1194,1178,1189,0.0,0.0
+A_pools,D4,E06,Google Hamina data centre,FI_way_1339135383,1169,1173,1185,1192,1168,1171,1185,1192,0.0,0.0
+A_pools,D4,E06,Google Hamina data centre,FI_relation_4510018,1156,1194,1184,1191,1155,1193,1183,1191,0.0,0.0
+A_pools,D4,E07,NorthC Datacenter Eindhoven (High Tech Campus),NL_node_3918634315,798,594,541,600,797,592,540,601,0.0,0.0
+A_pools,D4,E08,Yandex Mantsala data centre,FI_way_846760920,909,970,1052,1107,908,967,1049,1107,0.0,0.0
+A_pools,D4,E08,Yandex Mantsala data centre,FI_way_1246864464,934,973,1049,1105,934,970,1048,1105,0.0,0.0
+A_pools,D6,E01,Equinix PA10,FR_way_1121454054,93,72,72,69,93,76,74,69,1.0,0.0
+A_pools,D6,E02,Telia Helsinki Data Center (Telia HDC),FI_way_640329703,282,238,214,191,274,231,220,194,0.0,0.0
+A_pools,D6,E03,Meta Odense data centre,DK_way_648731568,932,935,1014,962,930,924,1018,970,0.0,0.0
+A_pools,D6,E03,Meta Odense data centre,DK_way_940299764,953,946,1012,986,951,938,1015,992,0.0,0.0
+A_pools,D6,E04,NorthC Datacenter Aalsmeer,NL_node_2765259404,585,723,754,686,577,720,735,697,0.0,0.0
+A_pools,D6,E05,Digital Realty VIE1 & VIE2,AT_way_31990236,100,132,183,188,99,141,189,192,1.0,0.0
+A_pools,D6,E06,Google Hamina data centre,FI_way_323686447,1164,1198,1182,1191,1164,1197,1180,1190,0.0,0.0
+A_pools,D6,E06,Google Hamina data centre,FI_way_748868810,1157,1196,1178,1190,1156,1194,1178,1189,0.0,0.0
+A_pools,D6,E06,Google Hamina data centre,FI_way_1339135383,1169,1173,1185,1193,1168,1171,1185,1192,0.0,0.0
+A_pools,D6,E06,Google Hamina data centre,FI_relation_4510018,1156,1195,1184,1192,1155,1193,1183,1191,0.0,0.0
+A_pools,D6,E07,NorthC Datacenter Eindhoven (High Tech Campus),NL_node_3918634315,798,610,508,577,797,592,540,601,0.0,0.0
+A_pools,D6,E08,Yandex Mantsala data centre,FI_way_846760920,909,967,1057,1101,908,967,1049,1107,0.0,0.0
+A_pools,D6,E08,Yandex Mantsala data centre,FI_way_1246864464,936,974,1054,1099,934,970,1048,1105,0.0,0.0
+A_pools_incl_unknown,D4,E01,Equinix PA10,FR_way_1121454054,95,82,76,69,93,76,74,69,1.0,0.0
+A_pools_incl_unknown,D4,E02,Telia Helsinki Data Center (Telia HDC),FI_way_640329703,282,229,220,196,274,231,220,194,1.0,0.0
+A_pools_incl_unknown,D4,E03,Meta Odense data centre,DK_way_648731568,940,932,1020,980,930,924,1018,970,0.0,0.0
+A_pools_incl_unknown,D4,E03,Meta Odense data centre,DK_way_940299764,967,938,1021,1002,951,938,1015,992,0.0,0.0
+A_pools_incl_unknown,D4,E04,NorthC Datacenter Aalsmeer,NL_node_2765259404,588,742,746,714,577,720,735,697,0.0,0.0
+A_pools_incl_unknown,D4,E05,Digital Realty VIE1 & VIE2,AT_way_31990236,100,136,178,182,99,141,189,192,9.0,0.0
+A_pools_incl_unknown,D4,E06,Google Hamina data centre,FI_way_323686447,1165,1200,1183,1191,1164,1197,1180,1190,0.0,0.0
+A_pools_incl_unknown,D4,E06,Google Hamina data centre,FI_way_748868810,1157,1197,1179,1190,1156,1194,1178,1189,0.0,0.0
+A_pools_incl_unknown,D4,E06,Google Hamina data centre,FI_way_1339135383,1167,1177,1185,1193,1168,1171,1185,1192,0.0,0.0
+A_pools_incl_unknown,D4,E06,Google Hamina data centre,FI_relation_4510018,1155,1195,1184,1192,1155,1193,1183,1191,0.0,0.0
+A_pools_incl_unknown,D4,E07,NorthC Datacenter Eindhoven (High Tech Campus),NL_node_3918634315,809,606,551,617,797,592,540,601,0.0,0.0
+A_pools_incl_unknown,D4,E08,Yandex Mantsala data centre,FI_way_846760920,926,1019,1061,1120,908,967,1049,1107,0.0,0.0
+A_pools_incl_unknown,D4,E08,Yandex Mantsala data centre,FI_way_1246864464,949,1026,1060,1117,934,970,1048,1105,0.0,0.0
+A_pools_incl_unknown,D6,E01,Equinix PA10,FR_way_1121454054,99,79,76,69,93,76,74,69,1.0,0.0
+A_pools_incl_unknown,D6,E02,Telia Helsinki Data Center (Telia HDC),FI_way_640329703,297,228,219,196,274,231,220,194,1.0,0.0
+A_pools_incl_unknown,D6,E03,Meta Odense data centre,DK_way_648731568,943,947,1016,980,930,924,1018,970,0.0,0.0
+A_pools_incl_unknown,D6,E03,Meta Odense data centre,DK_way_940299764,969,958,1017,1002,951,938,1015,992,0.0,0.0
+A_pools_incl_unknown,D6,E04,NorthC Datacenter Aalsmeer,NL_node_2765259404,594,764,718,714,577,720,735,697,0.0,0.0
+A_pools_incl_unknown,D6,E05,Digital Realty VIE1 & VIE2,AT_way_31990236,110,139,178,182,99,141,189,192,9.0,0.0
+A_pools_incl_unknown,D6,E06,Google Hamina data centre,FI_way_323686447,1165,1200,1183,1192,1164,1197,1180,1190,0.0,0.0
+A_pools_incl_unknown,D6,E06,Google Hamina data centre,FI_way_748868810,1157,1197,1180,1191,1156,1194,1178,1189,0.0,0.0
+A_pools_incl_unknown,D6,E06,Google Hamina data centre,FI_way_1339135383,1167,1177,1185,1195,1168,1171,1185,1192,0.0,0.0
+A_pools_incl_unknown,D6,E06,Google Hamina data centre,FI_relation_4510018,1155,1196,1184,1194,1155,1193,1183,1191,0.0,0.0
+A_pools_incl_unknown,D6,E07,NorthC Datacenter Eindhoven (High Tech Campus),NL_node_3918634315,814,641,550,617,797,592,540,601,0.0,0.0
+A_pools_incl_unknown,D6,E08,Yandex Mantsala data centre,FI_way_846760920,927,1031,1069,1120,908,967,1049,1107,0.0,0.0
+A_pools_incl_unknown,D6,E08,Yandex Mantsala data centre,FI_way_1246864464,951,1041,1067,1117,934,970,1048,1105,0.0,0.0
+A_schools,D4,E01,Equinix PA10,FR_way_1121454054,49,54,44,50,93,76,74,69,0.0,88.0
+A_schools,D4,E02,Telia Helsinki Data Center (Telia HDC),FI_way_640329703,245,222,204,179,274,231,220,194,0.0,25.0
+A_schools,D4,E03,Meta Odense data centre,DK_way_648731568,888,941,1024,970,930,924,1018,970,0.0,3.0
+A_schools,D4,E03,Meta Odense data centre,DK_way_940299764,921,949,1027,995,951,938,1015,992,0.0,3.0
+A_schools,D4,E04,NorthC Datacenter Aalsmeer,NL_node_2765259404,636,753,746,702,577,720,735,697,0.0,9.0
+A_schools,D4,E05,Digital Realty VIE1 & VIE2,AT_way_31990236,90,147,189,199,99,141,189,192,0.0,31.0
+A_schools,D4,E06,Google Hamina data centre,FI_way_323686447,1165,1198,1174,1184,1164,1197,1180,1190,0.0,1.0
+A_schools,D4,E06,Google Hamina data centre,FI_way_748868810,1160,1197,1171,1185,1156,1194,1178,1189,0.0,1.0
+A_schools,D4,E06,Google Hamina data centre,FI_way_1339135383,1169,1169,1183,1187,1168,1171,1185,1192,0.0,1.0
+A_schools,D4,E06,Google Hamina data centre,FI_relation_4510018,1154,1194,1178,1186,1155,1193,1183,1191,0.0,1.0
+A_schools,D4,E07,NorthC Datacenter Eindhoven (High Tech Campus),NL_node_3918634315,829,630,553,608,797,592,540,601,0.0,12.0
+A_schools,D4,E08,Yandex Mantsala data centre,FI_way_846760920,935,991,1031,1115,908,967,1049,1107,0.0,1.0
+A_schools,D4,E08,Yandex Mantsala data centre,FI_way_1246864464,949,999,1030,1113,934,970,1048,1105,0.0,1.0
+A_schools,D6,E01,Equinix PA10,FR_way_1121454054,65,54,44,50,93,76,74,69,0.0,88.0
+A_schools,D6,E02,Telia Helsinki Data Center (Telia HDC),FI_way_640329703,255,222,204,179,274,231,220,194,0.0,25.0
+A_schools,D6,E03,Meta Odense data centre,DK_way_648731568,888,927,1015,968,930,924,1018,970,0.0,3.0
+A_schools,D6,E03,Meta Odense data centre,DK_way_940299764,919,939,1017,993,951,938,1015,992,0.0,3.0
+A_schools,D6,E04,NorthC Datacenter Aalsmeer,NL_node_2765259404,607,722,733,701,577,720,735,697,0.0,9.0
+A_schools,D6,E05,Digital Realty VIE1 & VIE2,AT_way_31990236,111,149,189,199,99,141,189,192,0.0,31.0
+A_schools,D6,E06,Google Hamina data centre,FI_way_323686447,1165,1198,1181,1189,1164,1197,1180,1190,0.0,1.0
+A_schools,D6,E06,Google Hamina data centre,FI_way_748868810,1160,1197,1180,1190,1156,1194,1178,1189,0.0,1.0
+A_schools,D6,E06,Google Hamina data centre,FI_way_1339135383,1168,1169,1184,1192,1168,1171,1185,1192,0.0,1.0
+A_schools,D6,E06,Google Hamina data centre,FI_relation_4510018,1153,1194,1183,1191,1155,1193,1183,1191,0.0,1.0
+A_schools,D6,E07,NorthC Datacenter Eindhoven (High Tech Campus),NL_node_3918634315,834,615,553,607,797,592,540,601,0.0,12.0
+A_schools,D6,E08,Yandex Mantsala data centre,FI_way_846760920,933,991,1055,1115,908,967,1049,1107,0.0,1.0
+A_schools,D6,E08,Yandex Mantsala data centre,FI_way_1246864464,947,998,1053,1113,934,970,1048,1105,0.0,1.0
+B_both,D4,E01,Equinix PA10,FR_way_1121454054,49,55,45,52,70,70,58,61,1.0,88.0
+B_both,D4,E02,Telia Helsinki Data Center (Telia HDC),FI_way_640329703,216,224,204,179,222,221,203,174,0.0,25.0
+B_both,D4,E03,Meta Odense data centre,DK_way_648731568,892,948,1038,968,929,946,1017,971,0.0,3.0
+B_both,D4,E03,Meta Odense data centre,DK_way_940299764,921,957,1039,993,951,950,1014,987,0.0,3.0
+B_both,D4,E04,NorthC Datacenter Aalsmeer,NL_node_2765259404,648,749,817,700,568,707,720,688,0.0,9.0
+B_both,D4,E05,Digital Realty VIE1 & VIE2,AT_way_31990236,101,152,191,198,117,148,193,196,1.0,31.0
+B_both,D4,E06,Google Hamina data centre,FI_way_323686447,1166,1199,1181,1185,1165,1197,1179,1190,0.0,1.0
+B_both,D4,E06,Google Hamina data centre,FI_way_748868810,1161,1198,1180,1186,1155,1194,1177,1189,0.0,1.0
+B_both,D4,E06,Google Hamina data centre,FI_way_1339135383,1170,1169,1184,1188,1168,1171,1185,1192,0.0,1.0
+B_both,D4,E06,Google Hamina data centre,FI_relation_4510018,1155,1195,1183,1187,1153,1193,1182,1191,0.0,1.0
+B_both,D4,E07,NorthC Datacenter Eindhoven (High Tech Campus),NL_node_3918634315,790,530,518,566,745,504,513,559,0.0,12.0
+B_both,D4,E08,Yandex Mantsala data centre,FI_way_846760920,935,996,1049,1117,909,973,1047,1113,0.0,1.0
+B_both,D4,E08,Yandex Mantsala data centre,FI_way_1246864464,949,1009,1048,1116,935,979,1045,1111,0.0,1.0
+B_both,D6,E01,Equinix PA10,FR_way_1121454054,65,51,44,52,70,70,58,61,1.0,88.0
+B_both,D6,E02,Telia Helsinki Data Center (Telia HDC),FI_way_640329703,235,232,201,176,222,221,203,174,0.0,25.0
+B_both,D6,E03,Meta Odense data centre,DK_way_648731568,892,955,1008,961,929,946,1017,971,0.0,3.0
+B_both,D6,E03,Meta Odense data centre,DK_way_940299764,921,963,1011,984,951,950,1014,987,0.0,3.0
+B_both,D6,E04,NorthC Datacenter Aalsmeer,NL_node_2765259404,615,721,748,685,568,707,720,688,0.0,9.0
+B_both,D6,E05,Digital Realty VIE1 & VIE2,AT_way_31990236,129,141,189,195,117,148,193,196,1.0,31.0
+B_both,D6,E06,Google Hamina data centre,FI_way_323686447,1166,1199,1181,1190,1165,1197,1179,1190,0.0,1.0
+B_both,D6,E06,Google Hamina data centre,FI_way_748868810,1161,1198,1180,1191,1155,1194,1177,1189,0.0,1.0
+B_both,D6,E06,Google Hamina data centre,FI_way_1339135383,1169,1169,1184,1194,1168,1171,1185,1192,0.0,1.0
+B_both,D6,E06,Google Hamina data centre,FI_relation_4510018,1154,1195,1183,1192,1153,1193,1182,1191,0.0,1.0
+B_both,D6,E07,NorthC Datacenter Eindhoven (High Tech Campus),NL_node_3918634315,788,558,488,552,745,504,513,559,0.0,12.0
+B_both,D6,E08,Yandex Mantsala data centre,FI_way_846760920,933,998,1061,1113,909,973,1047,1113,0.0,1.0
+B_both,D6,E08,Yandex Mantsala data centre,FI_way_1246864464,948,1011,1058,1111,935,979,1045,1111,0.0,1.0
+B_pools,D4,E01,Equinix PA10,FR_way_1121454054,72,74,59,61,70,70,58,61,1.0,0.0
+B_pools,D4,E02,Telia Helsinki Data Center (Telia HDC),FI_way_640329703,224,221,203,174,222,221,203,174,0.0,0.0
+B_pools,D4,E03,Meta Odense data centre,DK_way_648731568,927,944,1016,970,929,946,1017,971,0.0,0.0
+B_pools,D4,E03,Meta Odense data centre,DK_way_940299764,952,949,1012,988,951,950,1014,987,0.0,0.0
+B_pools,D4,E04,NorthC Datacenter Aalsmeer,NL_node_2765259404,575,725,723,690,568,707,720,688,0.0,0.0
+B_pools,D4,E05,Digital Realty VIE1 & VIE2,AT_way_31990236,119,148,190,195,117,148,193,196,1.0,0.0
+B_pools,D4,E06,Google Hamina data centre,FI_way_323686447,1164,1198,1181,1190,1165,1197,1179,1190,0.0,0.0
+B_pools,D4,E06,Google Hamina data centre,FI_way_748868810,1156,1195,1178,1189,1155,1194,1177,1189,0.0,0.0
+B_pools,D4,E06,Google Hamina data centre,FI_way_1339135383,1168,1174,1184,1192,1168,1171,1185,1192,0.0,0.0
+B_pools,D4,E06,Google Hamina data centre,FI_relation_4510018,1154,1193,1183,1191,1153,1193,1182,1191,0.0,0.0
+B_pools,D4,E07,NorthC Datacenter Eindhoven (High Tech Campus),NL_node_3918634315,745,489,514,559,745,504,513,559,0.0,0.0
+B_pools,D4,E08,Yandex Mantsala data centre,FI_way_846760920,912,1010,1050,1115,909,973,1047,1113,0.0,0.0
+B_pools,D4,E08,Yandex Mantsala data centre,FI_way_1246864464,937,1018,1047,1113,935,979,1045,1111,0.0,0.0
+B_pools,D6,E01,Equinix PA10,FR_way_1121454054,72,70,58,61,70,70,58,61,1.0,0.0
+B_pools,D6,E02,Telia Helsinki Data Center (Telia HDC),FI_way_640329703,231,235,197,172,222,221,203,174,0.0,0.0
+B_pools,D6,E03,Meta Odense data centre,DK_way_648731568,928,948,1011,964,929,946,1017,971,0.0,0.0
+B_pools,D6,E03,Meta Odense data centre,DK_way_940299764,954,953,1008,982,951,950,1014,987,0.0,0.0
+B_pools,D6,E04,NorthC Datacenter Aalsmeer,NL_node_2765259404,577,724,737,676,568,707,720,688,0.0,0.0
+B_pools,D6,E05,Digital Realty VIE1 & VIE2,AT_way_31990236,121,135,187,192,117,148,193,196,1.0,0.0
+B_pools,D6,E06,Google Hamina data centre,FI_way_323686447,1164,1198,1181,1191,1165,1197,1179,1190,0.0,0.0
+B_pools,D6,E06,Google Hamina data centre,FI_way_748868810,1156,1195,1178,1190,1155,1194,1177,1189,0.0,0.0
+B_pools,D6,E06,Google Hamina data centre,FI_way_1339135383,1168,1174,1184,1193,1168,1171,1185,1192,0.0,0.0
+B_pools,D6,E06,Google Hamina data centre,FI_relation_4510018,1154,1194,1183,1192,1153,1193,1182,1191,0.0,0.0
+B_pools,D6,E07,NorthC Datacenter Eindhoven (High Tech Campus),NL_node_3918634315,745,528,487,544,745,504,513,559,0.0,0.0
+B_pools,D6,E08,Yandex Mantsala data centre,FI_way_846760920,912,1008,1056,1110,909,973,1047,1113,0.0,0.0
+B_pools,D6,E08,Yandex Mantsala data centre,FI_way_1246864464,939,1017,1054,1107,935,979,1045,1111,0.0,0.0
+B_pools_incl_unknown,D4,E01,Equinix PA10,FR_way_1121454054,75,76,60,61,70,70,58,61,1.0,0.0
+B_pools_incl_unknown,D4,E02,Telia Helsinki Data Center (Telia HDC),FI_way_640329703,226,221,202,175,222,221,203,174,1.0,0.0
+B_pools_incl_unknown,D4,E03,Meta Odense data centre,DK_way_648731568,940,956,1020,978,929,946,1017,971,0.0,0.0
+B_pools_incl_unknown,D4,E03,Meta Odense data centre,DK_way_940299764,965,962,1017,999,951,950,1014,987,0.0,0.0
+B_pools_incl_unknown,D4,E04,NorthC Datacenter Aalsmeer,NL_node_2765259404,582,730,733,707,568,707,720,688,0.0,0.0
+B_pools_incl_unknown,D4,E05,Digital Realty VIE1 & VIE2,AT_way_31990236,118,142,184,184,117,148,193,196,9.0,0.0
+B_pools_incl_unknown,D4,E06,Google Hamina data centre,FI_way_323686447,1163,1200,1182,1191,1165,1197,1179,1190,0.0,0.0
+B_pools_incl_unknown,D4,E06,Google Hamina data centre,FI_way_748868810,1158,1197,1179,1190,1155,1194,1177,1189,0.0,0.0
+B_pools_incl_unknown,D4,E06,Google Hamina data centre,FI_way_1339135383,1165,1176,1185,1193,1168,1171,1185,1192,0.0,0.0
+B_pools_incl_unknown,D4,E06,Google Hamina data centre,FI_relation_4510018,1153,1195,1183,1192,1153,1193,1182,1191,0.0,0.0
+B_pools_incl_unknown,D4,E07,NorthC Datacenter Eindhoven (High Tech Campus),NL_node_3918634315,758,495,520,574,745,504,513,559,0.0,0.0
+B_pools_incl_unknown,D4,E08,Yandex Mantsala data centre,FI_way_846760920,927,1026,1062,1122,909,973,1047,1113,0.0,0.0
+B_pools_incl_unknown,D4,E08,Yandex Mantsala data centre,FI_way_1246864464,950,1035,1060,1120,935,979,1045,1111,0.0,0.0
+B_pools_incl_unknown,D6,E01,Equinix PA10,FR_way_1121454054,86,73,60,61,70,70,58,61,1.0,0.0
+B_pools_incl_unknown,D6,E02,Telia Helsinki Data Center (Telia HDC),FI_way_640329703,238,217,202,175,222,221,203,174,1.0,0.0
+B_pools_incl_unknown,D6,E03,Meta Odense data centre,DK_way_648731568,943,974,1013,978,929,946,1017,971,0.0,0.0
+B_pools_incl_unknown,D6,E03,Meta Odense data centre,DK_way_940299764,968,978,1012,999,951,950,1014,987,0.0,0.0
+B_pools_incl_unknown,D6,E04,NorthC Datacenter Aalsmeer,NL_node_2765259404,586,748,707,707,568,707,720,688,0.0,0.0
+B_pools_incl_unknown,D6,E05,Digital Realty VIE1 & VIE2,AT_way_31990236,122,143,184,184,117,148,193,196,9.0,0.0
+B_pools_incl_unknown,D6,E06,Google Hamina data centre,FI_way_323686447,1163,1200,1182,1192,1165,1197,1179,1190,0.0,0.0
+B_pools_incl_unknown,D6,E06,Google Hamina data centre,FI_way_748868810,1158,1197,1180,1191,1155,1194,1177,1189,0.0,0.0
+B_pools_incl_unknown,D6,E06,Google Hamina data centre,FI_way_1339135383,1165,1176,1185,1195,1168,1171,1185,1192,0.0,0.0
+B_pools_incl_unknown,D6,E06,Google Hamina data centre,FI_relation_4510018,1153,1196,1183,1193,1153,1193,1182,1191,0.0,0.0
+B_pools_incl_unknown,D6,E07,NorthC Datacenter Eindhoven (High Tech Campus),NL_node_3918634315,763,559,518,574,745,504,513,559,0.0,0.0
+B_pools_incl_unknown,D6,E08,Yandex Mantsala data centre,FI_way_846760920,928,1044,1074,1122,909,973,1047,1113,0.0,0.0
+B_pools_incl_unknown,D6,E08,Yandex Mantsala data centre,FI_way_1246864464,953,1049,1071,1120,935,979,1045,1111,0.0,0.0
+B_schools,D4,E01,Equinix PA10,FR_way_1121454054,49,55,45,52,70,70,58,61,0.0,88.0
+B_schools,D4,E02,Telia Helsinki Data Center (Telia HDC),FI_way_640329703,215,222,205,178,222,221,203,174,0.0,25.0
+B_schools,D4,E03,Meta Odense data centre,DK_way_648731568,891,946,1037,968,929,946,1017,971,0.0,3.0
+B_schools,D4,E03,Meta Odense data centre,DK_way_940299764,921,955,1038,993,951,950,1014,987,0.0,3.0
+B_schools,D4,E04,NorthC Datacenter Aalsmeer,NL_node_2765259404,644,748,816,697,568,707,720,688,0.0,9.0
+B_schools,D4,E05,Digital Realty VIE1 & VIE2,AT_way_31990236,101,149,192,199,117,148,193,196,0.0,31.0
+B_schools,D4,E06,Google Hamina data centre,FI_way_323686447,1165,1198,1181,1185,1165,1197,1179,1190,0.0,1.0
+B_schools,D4,E06,Google Hamina data centre,FI_way_748868810,1159,1197,1180,1186,1155,1194,1177,1189,0.0,1.0
+B_schools,D4,E06,Google Hamina data centre,FI_way_1339135383,1169,1168,1184,1188,1168,1171,1185,1192,0.0,1.0
+B_schools,D4,E06,Google Hamina data centre,FI_relation_4510018,1153,1194,1183,1187,1153,1193,1182,1191,0.0,1.0
+B_schools,D4,E07,NorthC Datacenter Eindhoven (High Tech Campus),NL_node_3918634315,790,529,516,567,745,504,513,559,0.0,12.0
+B_schools,D4,E08,Yandex Mantsala data centre,FI_way_846760920,935,994,1048,1116,909,973,1047,1113,0.0,1.0
+B_schools,D4,E08,Yandex Mantsala data centre,FI_way_1246864464,949,1005,1045,1115,935,979,1045,1111,0.0,1.0
+B_schools,D6,E01,Equinix PA10,FR_way_1121454054,63,56,45,52,70,70,58,61,0.0,88.0
+B_schools,D6,E02,Telia Helsinki Data Center (Telia HDC),FI_way_640329703,228,223,205,178,222,221,203,174,0.0,25.0
+B_schools,D6,E03,Meta Odense data centre,DK_way_648731568,891,951,1015,967,929,946,1017,971,0.0,3.0
+B_schools,D6,E03,Meta Odense data centre,DK_way_940299764,921,958,1017,990,951,950,1014,987,0.0,3.0
+B_schools,D6,E04,NorthC Datacenter Aalsmeer,NL_node_2765259404,607,714,728,696,568,707,720,688,0.0,9.0
+B_schools,D6,E05,Digital Realty VIE1 & VIE2,AT_way_31990236,129,151,192,199,117,148,193,196,0.0,31.0
+B_schools,D6,E06,Google Hamina data centre,FI_way_323686447,1164,1198,1181,1189,1165,1197,1179,1190,0.0,1.0
+B_schools,D6,E06,Google Hamina data centre,FI_way_748868810,1159,1197,1180,1190,1155,1194,1177,1189,0.0,1.0
+B_schools,D6,E06,Google Hamina data centre,FI_way_1339135383,1168,1168,1184,1192,1168,1171,1185,1192,0.0,1.0
+B_schools,D6,E06,Google Hamina data centre,FI_relation_4510018,1152,1194,1183,1191,1153,1193,1182,1191,0.0,1.0
+B_schools,D6,E07,NorthC Datacenter Eindhoven (High Tech Campus),NL_node_3918634315,787,529,516,567,745,504,513,559,0.0,12.0
+B_schools,D6,E08,Yandex Mantsala data centre,FI_way_846760920,932,996,1053,1117,909,973,1047,1113,0.0,1.0
+B_schools,D6,E08,Yandex Mantsala data centre,FI_way_1246864464,948,1003,1051,1116,935,979,1045,1111,0.0,1.0

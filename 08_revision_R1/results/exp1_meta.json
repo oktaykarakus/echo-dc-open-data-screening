@@ -1,0 +1,20 @@
+{
+ "tertile_boundaries_inh_km2": [
+  1606.9647420875472,
+  5568.487059758673
+ ],
+ "n_eligible": 322,
+ "n_pos": 247,
+ "cv": {
+  "repeats_feasible": 200,
+  "boot_valid": 471,
+  "boot_infeasible": 29,
+  "conv_warnings_total": 0,
+  "quasi_sep_total": 0,
+  "n_groups": 48,
+  "folds_used": [
+   4,
+   5
+  ]
+ }
+}

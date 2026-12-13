@@ -1,0 +1,31 @@
+part,check,k,n,share,wilson95_lo,wilson95_hi
+a_automated,class differs from independent re-coding of A3 rules (all rows),0.0000,130.0000,0.0000,0.0000,0.0287
+a_automated,indoor_status differs from re-coded symmetric rule (pools; 10/100 before fix),0.0000,100.0000,0.0000,0.0000,0.0370
+b_hand_by_stratum,pool_other_access: inconsistent,1.0000,10.0000,0.1000,0.0179,0.4042
+b_hand_by_stratum,pool_other_access: cannot judge,9.0000,10.0000,0.9000,0.5958,0.9821
+b_hand_by_stratum,pool_other_access_inside_parent: inconsistent,0.0000,10.0000,0.0000,0.0000,0.2775
+b_hand_by_stratum,pool_other_access_inside_parent: cannot judge,10.0000,10.0000,1.0000,0.7225,1.0000
+b_hand_by_stratum,pool_private: inconsistent,0.0000,10.0000,0.0000,0.0000,0.2775
+b_hand_by_stratum,pool_private: cannot judge,10.0000,10.0000,1.0000,0.7225,1.0000
+b_hand_by_stratum,pool_private_inside_parent: inconsistent,1.0000,10.0000,0.1000,0.0179,0.4042
+b_hand_by_stratum,pool_private_inside_parent: cannot judge,8.0000,10.0000,0.8000,0.4902,0.9433
+b_hand_by_stratum,pool_public: inconsistent,0.0000,10.0000,0.0000,0.0000,0.2775
+b_hand_by_stratum,pool_public: cannot judge,7.0000,10.0000,0.7000,0.3968,0.8922
+b_hand_by_stratum,pool_public: access=customers (descriptive),7.0000,10.0000,0.7000,0.3968,0.8922
+b_hand_by_stratum,pool_unknown_access: inconsistent,0.0000,10.0000,0.0000,0.0000,0.2775
+b_hand_by_stratum,pool_unknown_access: cannot judge,10.0000,10.0000,1.0000,0.7225,1.0000
+b_hand_by_stratum,pool_unknown_access_inside_parent: inconsistent,0.0000,10.0000,0.0000,0.0000,0.2775
+b_hand_by_stratum,pool_unknown_access_inside_parent: cannot judge,9.0000,10.0000,0.9000,0.5958,0.9821
+b_hand_by_stratum,public_bath: inconsistent,4.0000,10.0000,0.4000,0.1682,0.6873
+b_hand_by_stratum,public_bath: cannot judge,2.0000,10.0000,0.2000,0.0567,0.5098
+b_hand_by_stratum,school: inconsistent,0.0000,30.0000,0.0000,0.0000,0.1135
+b_hand_by_stratum,school: cannot judge,3.0000,30.0000,0.1000,0.0346,0.2562
+b_hand_by_stratum,sports_centre_swimming: inconsistent,1.0000,10.0000,0.1000,0.0179,0.4042
+b_hand_by_stratum,sports_centre_swimming: cannot judge,1.0000,10.0000,0.1000,0.0179,0.4042
+b_hand_by_stratum,water_park: inconsistent,2.0000,10.0000,0.2000,0.0567,0.5098
+b_hand_by_stratum,water_park: cannot judge,2.0000,10.0000,0.2000,0.0567,0.5098
+b_hand_overall_unweighted,schools: inconsistent,0.0000,30.0000,0.0000,0.0000,0.1135
+c_weighted_primary_set,hand 'inconsistent' (population-weighted),,,0.0823,,
+c_weighted_primary_set,open-water/non-pool by name (population-weighted),,,0.0823,,
+c_weighted_primary_set,access=customers (population-weighted),,,0.3472,,
+c_weighted_primary_set,"weights (candidate objects): pool_public=18952, public_bath=1893, sports_centre_swimming=10849, water_park=6518",,,,,

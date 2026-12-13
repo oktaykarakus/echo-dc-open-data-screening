@@ -1,0 +1,116 @@
+{
+ "G1": {
+  "pass": true,
+  "rows": {
+   "heat_demand": {
+    "ok": true,
+    "spearman": 0.9921008450247017,
+    "top_decile_overlap": 111,
+    "top20pct_overlap": 229,
+    "top20_overlap": 19,
+    "median_abs_drank": 22.0,
+    "max_abs_drank": 195,
+    "leaving_top_decile": 11
+   },
+   "anchors": {
+    "ok": true,
+    "spearman": 0.9750425395482987,
+    "top_decile_overlap": 108,
+    "top20pct_overlap": 217,
+    "top20_overlap": 14,
+    "median_abs_drank": 40.0,
+    "max_abs_drank": 306,
+    "leaving_top_decile": 14
+   },
+   "urban_compactness": {
+    "ok": true,
+    "spearman": 0.9898853114023077,
+    "top_decile_overlap": 111,
+    "top20pct_overlap": 224,
+    "top20_overlap": 17,
+    "median_abs_drank": 26.0,
+    "max_abs_drank": 236,
+    "leaving_top_decile": 11
+   },
+   "road_accessibility": {
+    "ok": true,
+    "spearman": 0.958135438340213,
+    "top_decile_overlap": 93,
+    "top20pct_overlap": 211,
+    "top20_overlap": 8,
+    "median_abs_drank": 60.0,
+    "max_abs_drank": 395,
+    "leaving_top_decile": 29
+   },
+   "[sub] hotmaps_only": {
+    "ok": true,
+    "spearman": 0.998684877918037,
+    "top_decile_overlap": 117,
+    "top20pct_overlap": 237,
+    "top20_overlap": 18,
+    "median_abs_drank": 9.0,
+    "max_abs_drank": 80,
+    "leaving_top_decile": 5
+   },
+   "[sub] hdd_only": {
+    "ok": true,
+    "spearman": 0.9960789802040939,
+    "top_decile_overlap": 114,
+    "top20pct_overlap": 234,
+    "top20_overlap": 19,
+    "median_abs_drank": 14.0,
+    "max_abs_drank": 130,
+    "leaving_top_decile": 8
+   }
+  }
+ },
+ "G2": {
+  "pass": true,
+  "checks": {
+   "A": 1.0,
+   "P": 1.0,
+   "H": 1.0,
+   "B*": 1.0,
+   "C": 1.0,
+   "Opportunity": 1.0,
+   "Feasibility": 1.0,
+   "dAUC_A_point": 1.0,
+   "dAUC_A_ci50": 1.0
+  },
+  "dAUC_A": 0.0031309041835357876,
+  "ci": [
+   -0.01280078434703823,
+   0.021700034982633152
+  ],
+  "skipped": 0
+ },
+ "G3": {
+  "pass": true,
+  "checks": {
+   "n": 1.0,
+   "pos": 1.0,
+   "dAUC_A": 1.0,
+   "ci_lo": 1.0,
+   "ci_hi": 1.0
+  },
+  "dAUC_A": -0.0011895321173671647,
+  "ci": [
+   -0.012482353432211357,
+   0.014503456961854741
+  ]
+ },
+ "G5": {
+  "pass": true,
+  "max_abs_diff_vs_stored_B0QA": 1.1102230246251565e-16
+ },
+ "G4": {
+  "pass": true,
+  "checks": {
+   "1km": true,
+   "2p5km": true,
+   "5km": true,
+   "10km": true
+  },
+  "n_records": 21
+ }
+}

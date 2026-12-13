@@ -8,9 +8,9 @@ The study develops **ECHO-DC**, an open-data screening index for data-centre was
 
 ## Attribution
 
-ECHO-DC, the original research, the original data-extraction notebook and the original scoring code are the work of **Isobelle Turvey (I.T.)**. The later analyses, the verification of the workflow and this reproducibility package (stages `01_` to `07_`, tests and documentation) were prepared by the authors with generative-AI assistance, as disclosed in the manuscript, and were reviewed by the authors.
+ECHO-DC, the original research, the original data-extraction notebook and the original scoring code are the work of **Isobelle Turvey (I.T.)**. The later analyses, the verification of the workflow and this reproducibility package (stages `01_` to `08_`, tests and documentation) were prepared by the authors with generative-AI assistance, as disclosed in the manuscript, and were reviewed by the authors.
 
-Manuscript identifier / archive link: *to be added on publication.*
+Manuscript identifier / archive link: *to be added on publication.* The revised manuscript (first revision) adds the exploratory and sensitivity analyses of stage `08_revision_R1/`; release `revision-1` of this repository corresponds to it.
 
 ## Repository layout
 
@@ -25,6 +25,9 @@ Manuscript identifier / archive link: *to be added on publication.*
 | `05_france_network_proximity/` | Heat-network proximity benchmark for France (labels, AUC, paired block bootstrap) | Table 6; Figure 5 |
 | `06_gaussian_benchmark/` | Gaussian-copula benchmark of shortlist turnover | Table 5, Table S1; Figure 4 |
 | `07_manuscript_assets/` | Scripts and outputs that assemble the manuscript tables (`make_tables.py`) and figures (`make_figures.py`) | Tables 1–7, S1; Figures 1–6 |
+| `08_revision_R1/` | Revision 1: exploratory and sensitivity analyses added in the first review round (French strata, thresholds and network scale; heat-demand and road-map vintage; Spatial Accessibility variants; extended anchors; project decomposition and illustrative energy balance), with protocol, stored results, evidence, tests and the code for Figures 1–7 of the revised manuscript. See its README | Revised manuscript: Section 2.9; Tables 7–8; Figures 1–7 |
+
+Table and figure numbers in the third column of stages 01–07 refer to the original submission. In the revised manuscript, the operational-projects table and figure are Table 9 and Figure 7; Tables 7–8 and Figure 6 are new and come from `08_revision_R1/`. The component called Feasibility in the original submission is named **Spatial Accessibility** in the revised manuscript; it is the same quantity (`feasibility_score_*`, `FEAS` in the code), with an unchanged formula.
 
 Each stage has `src/` (code), `results/` (stored outputs) and, where applicable, `tests/`. Stored outputs were produced by the code in the same stage. Stages 02–07 read only the outputs of earlier stages.
 
@@ -67,6 +70,8 @@ All random components use fixed seeds (the Gaussian-copula benchmark: seed 20261
 ## Verification
 
 The pipeline of stages 02–07 was re-run in a clean copy of this repository on macOS (arm64) with Python 3.9.6, pandas 2.3.1, NumPy 2.0.2, SciPy 1.13.1, GeoPandas 1.0.1 and Matplotlib 3.9.4. All stored result tables (CSV) and the six manuscript figures were reproduced byte-for-byte; the only difference was the operating-system version string recorded in `06_gaussian_benchmark/results/benchmark_meta.json`. Test scripts: 13 (stage 02, pytest), plus the plain-assert tests of stages 03, 04 and 05, all passed.
+
+Stage `08_revision_R1/` is published exactly as run in the working layout of the analysis (its 7 tests passed there). Its README maps that layout onto the stage folders of this repository, and `08_revision_R1/MANIFEST.json` lists the SHA-256 of every file.
 
 ## Data, attribution and licences
 

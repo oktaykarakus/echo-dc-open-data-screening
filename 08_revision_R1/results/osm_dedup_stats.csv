@@ -1,0 +1,22 @@
+rule,facility_class,n_removed,note
+orig_exact_key_within_extract,orig,20,notebook cell 142 key
+orig_exact_key_cross_extract,orig,1095,notebook cell 154 key: category+name+lon/lat(6dp)
+info_orig_remaining_same_osm_id,orig,0,NOT removed (original method); same OSM object still present twice after key dedup
+exact_osm_id_cross_extract,pools(+parents),2561,
+pool_objects_collapsed_into_parent,pools,23222,
+pools_private_excluded,pools,979670,
+pools_unknown_access_outside_parent,pools,416696,
+pool_nodes_in_same_class_polygon,pools,333,
+pool_merged_within_100m,pools,5083,
+pool_facilities_total,pools,30648,
+pool_facilities_already_orig_anchor,pools,13375,
+pool_facilities_new,pools,17273,
+pool_nodes_in_same_class_polygon,pools_incl_unknown,653,
+pool_merged_within_100m,pools_incl_unknown,240411,
+pool_facilities_already_orig_anchor,pools_incl_unknown,13372,
+exact_osm_id_cross_extract,schools,1487,
+school_nodes_in_same_class_polygon,schools,13678,
+school_merged_within_100m,schools,32416,
+school_facilities_total,schools,211493,
+school_facilities_already_orig_anchor,schools,79,
+school_facilities_new,schools,211414,

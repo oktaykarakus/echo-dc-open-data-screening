@@ -1,0 +1,89 @@
+{
+ "scenario_reference": {
+  "original": {
+   "top10_FR": 84,
+   "top10_GB": 25,
+   "fr_auc_A": 0.9420242914979757,
+   "fr_dauc_A_P": 0.0031309041835357876,
+   "stable_n": 67
+  },
+  "hotmaps_removed_empirical_reference": {
+   "rho": 0.998685,
+   "top10_overlap": 117
+  }
+ },
+ "roads": {
+  "n_compared": 1215,
+  "excluded": {
+   "CZ_node_9956577119": {
+    "drank": 0
+   }
+  },
+  "unexplained_residual": {
+   "CZ_way_22776917": {
+    "drank": -163
+   }
+  },
+  "opp_max_abs_diff": 0.0,
+  "spearman": 0.9989866772535706,
+  "exact_rank_matches": 221,
+  "median_abs_drank": 2.0,
+  "p90_abs_drank": 9.0,
+  "max_abs_drank": 192,
+  "n_absd_gt_50": 14,
+  "n_absd_gt_100": 9,
+  "n_absd_gt_200": 0,
+  "top10_overlap": 120,
+  "absd_gt_50_by_country": "FI:7;DE:2;CZ:2;FR:2;GB:1",
+  "absd_gt_100_by_country": "FI:6;DE:2;CZ:1",
+  "six_largest_FI": [
+   {
+    "facility_id": "FI_way_610260933",
+    "lit_rank_recovered": 706,
+    "early_rank": 898,
+    "drank": 192
+   },
+   {
+    "facility_id": "FI_way_610260932",
+    "lit_rank_recovered": 723,
+    "early_rank": 894,
+    "drank": 171
+   },
+   {
+    "facility_id": "FI_way_610260931",
+    "lit_rank_recovered": 730,
+    "early_rank": 891,
+    "drank": 161
+   },
+   {
+    "facility_id": "FI_way_459879213",
+    "lit_rank_recovered": 732,
+    "early_rank": 887,
+    "drank": 155
+   },
+   {
+    "facility_id": "FI_way_1077698708",
+    "lit_rank_recovered": 737,
+    "early_rank": 889,
+    "drank": 152
+   },
+   {
+    "facility_id": "FI_way_1238398882",
+    "lit_rank_recovered": 747,
+    "early_rank": 884,
+    "drank": 137
+   }
+  ],
+  "six_largest_FI_location_check": {
+   "lat_range": [
+    60.3420941,
+    60.3432126
+   ],
+   "lon_range": [
+    25.0294824,
+    25.0312234
+   ]
+  },
+  "note": "Like-for-like: B0 early_literature_score (250101 roads, Opp/Feas rounded to 4 dp as in the original) vs recovered original (undated -latest roads). Opportunity identical, so rank differences arise in the road indicators; snapshot effect is not fully isolated because one CZ residual is unexplained (flagged)."
+ }
+}

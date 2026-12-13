@@ -1,0 +1,28 @@
+{
+ "mode": "FINAL",
+ "extracts_present": [
+  "AT",
+  "BE",
+  "CH",
+  "CZ",
+  "DE",
+  "DK",
+  "ES",
+  "FI",
+  "FR",
+  "GB",
+  "GR",
+  "HU",
+  "IE",
+  "IT",
+  "NL",
+  "NO",
+  "PL",
+  "PT",
+  "RO",
+  "SE"
+ ],
+ "nonzero_rc": [],
+ "audit_ok": true,
+ "build_from_all_20": true
+}

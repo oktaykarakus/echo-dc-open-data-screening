@@ -1,0 +1,9 @@
+case_id,project,n_records,median_rank,best_rank,worst_rank,median_rank_V0_original,median_rank_V1_roads_excluded,median_rank_V2_both_roads_reversed,median_rank_V3_compactness_only,median_rank_V4_density_reversed_only,median_rank_V5_distance_reversed_only
+E01,Equinix PA10,1,70.0,70,70,70.0,82.0,235.0,74.0,200.0,45.0
+E02,Telia Helsinki Data Center (Telia HDC),1,221.0,221,221,221.0,325.0,347.0,422.0,319.0,220.0
+E03,Meta Odense data centre,2,948.0,946,950,948.0,950.5,893.0,902.0,982.5,907.5
+E04,NorthC Datacenter Aalsmeer,1,707.0,707,707,707.0,583.0,471.0,435.0,616.0,617.0
+E05,Digital Realty VIE1 & VIE2,1,148.0,148,148,148.0,163.0,206.0,167.0,161.0,157.0
+E06,Google Hamina data centre,4,1193.5,1171,1197,1193.5,1147.0,1061.5,1127.5,1131.0,1091.0
+E07,NorthC Datacenter Eindhoven (High Tech Campus),1,504.0,504,504,504.0,625.0,752.0,631.0,625.0,591.0
+E08,Yandex Mantsala data centre,2,976.0,973,979,976.0,1095.0,1127.0,1118.0,1052.5,1129.0
